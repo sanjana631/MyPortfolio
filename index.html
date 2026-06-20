@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Sanjana H S - Premium Portfolio | Computer Science | Full Stack Developer | AI Enthusiast">
+    <meta name="keywords" content="Portfolio, Computer Science, Full Stack Developer, MERN, React, Node.js">
+    <meta name="author" content="Sanjana H S">
+    <meta name="theme-color" content="#050816">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Sanjana H S - Premium Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-container">
+            <div class="loading-logo">SANJANA</div>
+            <div class="loading-ring"></div>
+            <p class="loading-text">Loading <span id="loadingPercent">0</span>%</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">SANJANA</div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">SANJANA H S</h1>
+                
+                <div class="typing-container">
+                    <p class="typing-text"><span id="typingText"></span><span class="typing-cursor">|</span></p>
+                </div>
+
+                <p class="hero-description">
+                    Passionate Information Science undergraduate with a CGPA of 9.53, specializing in Full Stack Development, AI-powered applications, and innovative problem-solving through modern technologies.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="Sanjana_resume.pdf" download class="btn btn-primary">Download Resume</a>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact Me</button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card" data-target="9.53">
+                        <h3 class="stat-value"><span class="counter">0</span>.53</h3>
+                        <p class="stat-label">CGPA</p>
+                    </div>
+                    <div class="stat-card" data-target="4">
+                        <h3 class="stat-value"><span class="counter">0</span>+</h3>
+                        <p class="stat-label">Projects</p>
+                    </div>
+                    <div class="stat-card" data-target="1">
+                        <h3 class="stat-value"><span class="counter">0</span>+</h3>
+                        <p class="stat-label">Hackathon Awards</p>
+                    </div>
+                    <div class="stat-card" data-target="15">
+                        <h3 class="stat-value"><span class="counter">0</span>+</h3>
+                        <p class="stat-label">Technologies</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="profile-circle">
+                    <div class="glow-ring"></div>
+                    <img src="profile.png" alt="Sanjana H S" class="profile-image">
+                </div>
+                <div class="floating-particles">
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                    <div class="particle"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="section-container">
+            <h2 class="section-title reveal">About Me</h2>
+            
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p>
+                        Motivated Information Science undergraduate with strong knowledge of Data Structures, Database Management Systems, Computer Networks, Operating Systems, and Software Engineering principles.
+                    </p>
+                    <p>
+                        Experienced in developing AI-powered applications, semantic search systems, healthcare solutions, and full-stack web applications. Passionate about building impactful technology solutions that solve real-world problems.
+                    </p>
+                </div>
+
+                <div class="about-attributes">
+                    <div class="attribute-card reveal">
+                        <div class="attribute-icon">💡</div>
+                        <h3>Problem Solving</h3>
+                        <p>Innovative approach to complex challenges</p>
+                    </div>
+                    <div class="attribute-card reveal">
+                        <div class="attribute-icon">🎓</div>
+                        <h3>Academic Excellence</h3>
+                        <p>CGPA 9.53 | Strong fundamentals</p>
+                    </div>
+                    <div class="attribute-card reveal">
+                        <div class="attribute-icon">🤝</div>
+                        <h3>Collaboration</h3>
+                        <p>Team player with communication skills</p>
+                    </div>
+                    <div class="attribute-card reveal">
+                        <div class="attribute-icon">⚡</div>
+                        <h3>Full Stack Developer</h3>
+                        <p>MERN Stack expertise | Modern web tech</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="section-container">
+            <h2 class="section-title reveal">Education</h2>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Engineering</h3>
+                        <p class="timeline-subtitle">Information Science and Engineering</p>
+                        <p class="timeline-school">Vidyavardhaka College of Engineering</p>
+                        <p class="timeline-date">2023 – 2027</p>
+                        <p class="timeline-info"><strong>CGPA:</strong> 9.53</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Pre-University Course</h3>
+                        <p class="timeline-school">Marimallappa PU College</p>
+                        <p class="timeline-date">2021 – 2023</p>
+                        <p class="timeline-info"><strong>Percentage:</strong> 92%</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>SSLC</h3>
+                        <p class="timeline-school">Avila Girls High School</p>
+                        <p class="timeline-info"><strong>Percentage:</strong> 93.92%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="section-container">
+            <h2 class="section-title reveal">Skills</h2>
+
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skills-category reveal">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="skills-category reveal">
+                    <h3 class="category-title">Web Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML & CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js & Express.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">REST APIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Core Subjects -->
+                <div class="skills-category reveal">
+                    <h3 class="category-title">Core Subjects</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Data Structures</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">DBMS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Computer Networks</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 78%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Operating Systems</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skills-category reveal">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="section-container">
+            <h2 class="section-title reveal">Featured Projects</h2>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal" data-project="1">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                        <div class="project-overlay">
+                            <button class="btn-icon" onclick="openProjectModal(1)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Hybrid Semantic Search Engine</h3>
+                        <p>AI-powered legal information retrieval system</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Streamlit</span>
+                            <span class="tech-badge">NLP</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-small">GitHub</button>
+                            <button class="btn-small" onclick="openProjectModal(1)">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal" data-project="2">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                        <div class="project-overlay">
+                            <button class="btn-icon" onclick="openProjectModal(2)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>PulseMap – Health Platform</h3>
+                        <p>AI-powered health assessment with 3D visualization</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Three.js</span>
+                            <span class="tech-badge">AI</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-small">GitHub</button>
+                            <button class="btn-small" onclick="openProjectModal(2)">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal" data-project="3">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                        <div class="project-overlay">
+                            <button class="btn-icon" onclick="openProjectModal(3)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Restaurant Reservation System</h3>
+                        <p>MERN stack booking platform with authentication</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">MERN</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">Auth</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-small">GitHub</button>
+                            <button class="btn-small" onclick="openProjectModal(3)">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reveal" data-project="4">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                        <div class="project-overlay">
+                            <button class="btn-icon" onclick="openProjectModal(4)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Sell Agro Buy</h3>
+                        <p>Farmer management system with product database</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">SQL</span>
+                            <span class="tech-badge">DBMS</span>
+                            <span class="tech-badge">Backend</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="btn-small">GitHub</button>
+                            <button class="btn-small" onclick="openProjectModal(4)">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">×</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section">
+        <div class="section-container">
+            <h2 class="section-title reveal">Achievements</h2>
+
+            <div class="achievements-grid">
+                <div class="achievement-card reveal">
+                    <div class="achievement-icon">🏆</div>
+                    <h3>Vibeathon Hackathon</h3>
+                    <p class="achievement-place">Second Place</p>
+                    <p class="achievement-desc">8-Hour Hackathon Competition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section">
+        <div class="section-container">
+            <h2 class="section-title reveal">Certifications</h2>
+
+            <div class="certifications-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-icon">📜</div>
+                    <h3>Cybersecurity Fundamentals</h3>
+                    <p>Introduction to Cybersecurity – Hands-on Join the Cyber Squad</p>
+                    <button class="btn-small">Verify</button>
+                </div>
+
+                <div class="cert-card reveal">
+                    <div class="cert-icon">📜</div>
+                    <h3>Django Development</h3>
+                    <p>Django Application Development with SQL and Databases</p>
+                    <button class="btn-small">Verify</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="section-container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <div class="info-item">
+                        <h4>Name</h4>
+                        <p>Sanjana H S</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:sanjanadass731@gmail.com">sanjanadass731@gmail.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+917019683224">+91 7019683224</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Location</h4>
+                        <p>Mysuru, Karnataka, India</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>LinkedIn</h4>
+                        <p><a href="https://www.linkedin.com/in/sanjana-h-s-79a446332" target="_blank">View Profile</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sanjana H S</h3>
+                <p>Information Science Student | Full Stack Developer | AI Enthusiast</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://www.linkedin.com/in/sanjana-h-s-79a446332" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                    <li><a href="mailto:sanjanadass731@gmail.com">Email</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Sanjana H S. Designed with passion and innovation.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
